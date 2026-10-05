@@ -1,0 +1,2 @@
+Welcome to the fc27-career-companion wiki!
+<img width="1672" height="941" alt="FC 27 Career Companion App Windows" src="https://github.com/user-attachments/assets/ed50ce6d-9f51-42c6-8469-dcd1bad2ea21" />
